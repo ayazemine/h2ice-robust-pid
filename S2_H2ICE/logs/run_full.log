@@ -1,0 +1,77 @@
+[2026-12-17T10:19:24+03:00] start #1 (phiP_max=0.40, Kd<=1.0, feas_constraint)
+[runner] studies=1 cores=64 cpu_workers=32 gpus=[] x2 quick=False
+[runner] stage=setup: 1 jobs
+[runner] stage setup finished in 0.1 min
+[runner] stage=tune: 1550 jobs
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[runner] stage tune finished in 717.0 min
+[runner] stage=analyze: 1 jobs
+[runner] stage analyze finished in 29.2 min
+[report] written to S2_H2ICE\report
+[runner] stage report finished in 0.0 min
+[runner] stage=bench: 1 jobs
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[runner] stage bench finished in 15.2 min
+[2026-12-17T23:00:58+03:00] exit 0
+[2026-12-17T23:59:17+03:00] start #1 (ref=L-SHADE: 80 derived jobs + analyze + report)
+[runner] studies=1 cores=64 cpu_workers=32 gpus=[] x2 quick=False
+[runner] stage=tune: 80 jobs
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[warn] S2: 0 training scenarios without feasible trim and 2 with an actuator-infeasible trajectory -> excluded
+[runner] stage tune finished in 35.5 min
+[runner] studies=1 cores=64 cpu_workers=32 gpus=[] x2 quick=False
+[runner] stage=analyze: 1 jobs
+[runner] stage analyze finished in 22.7 min
+[runner] studies=1 cores=64 cpu_workers=64 gpus=[] x2 quick=False
+[report] written to S2_H2ICE\report
+[runner] stage report finished in 0.0 min
+[2026-12-18T00:57:34+03:00] exit 0

@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: out-of-sample cost of the solutions of all runs, nominal vs scenario-robust tuning (one-sided Mann-Whitney U, Holm-corrected over all rows; A12 = P(robust < nominal)). Note: robust training and this test sample the same uncertainty box; see T4x for the enlarged box.}
+\label{tab:S2_rob}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Nominal-tuned mean & Robust-tuned mean & Nominal P95 & Robust P95 & p (robust<nominal) & p (Holm) & A12 (robust<nominal) \\
+\midrule
+CMA-ES-FOPID & 12.04 & 4.747 & 12.07 & 4.979 & 1.510e-11 & 1.359e-10 & 1 \\
+L-SHADE-FOPID & 12.03 & 4.969 & 12.05 & 4.985 & 1.510e-11 & 1.359e-10 & 1 \\
+Proposed-FOPID & 12.03 & 4.957 & 12.05 & 4.982 & 1.510e-11 & 1.359e-10 & 1 \\
+CMA-ES-PID2F & 7.811 & 2.648 & 7.821 & 2.65 & 1.510e-11 & 1.359e-10 & 1 \\
+L-SHADE-PID2F & 7.813 & 2.648 & 7.814 & 2.649 & 1.510e-11 & 1.359e-10 & 1 \\
+Proposed-PID2F & 7.813 & 2.648 & 7.816 & 2.649 & 1.510e-11 & 1.359e-10 & 1 \\
+CMA-ES-PID & 10.76 & 3.823 & 10.78 & 3.823 & 1.510e-11 & 1.359e-10 & 1 \\
+L-SHADE-PID & 10.75 & 3.823 & 10.75 & 3.823 & 1.510e-11 & 1.359e-10 & 1 \\
+Proposed-PID & 10.75 & 3.823 & 10.75 & 3.823 & 1.510e-11 & 1.359e-10 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}

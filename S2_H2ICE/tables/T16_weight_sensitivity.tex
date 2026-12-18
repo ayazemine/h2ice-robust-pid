@@ -1,0 +1,16 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: effect of the cost weights on the L-SHADE-PID solution (median run). Note: J medians of different weight settings are not comparable.}
+\label{tab:S2_T16_weight_sensitivity}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Case & Runs & Kp & Ki & Kd & ITAE (norm.) & TV (norm.) & Extra (norm.) & J median & Active bounds \\
+\midrule
+x1 (paper) & 30 & 2.766 & 4.616 & 0.2397 & 0.2654 & 1.292 & 1.329 & 0.3964 & 1 \\
+w\_u x0.25, w\_x x0.25 & 10 & 3.965 & 4.616 & 0.4517 & 0.2475 & 2.333 & 1.371 & 0.2938 & 1 \\
+w\_u x1, w\_x x4 & 10 & 2.739 & 4.582 & 0.2809 & 0.2695 & 1.332 & 1.276 & 0.5913 & 1 \\
+w\_u x4, w\_x x4 & 10 & 2.414 & 3.039 & 0.188 & 0.304 & 1.041 & 1.261 & 0.7644 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

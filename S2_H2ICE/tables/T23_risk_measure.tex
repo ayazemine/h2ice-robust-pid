@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: sensitivity of scenario-robust tuning to the risk measure (L-SHADE-PID; same 32 training scenarios; CVaR at alpha=0.8). Each run's solution evaluated on 200 unseen plants; per-run mean, P95, CVaR0.8 and worst cost compared across groups (Mann-Whitney U vs mean+std, Holm; + = mean+std better).}
+\label{tab:S2_risk}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Statistic over plants & Risk measure & Runs & Median over runs & Mean over runs & p vs mean+std (Holm) & A12 & +/=/- \\
+\midrule
+mean & mean+std (robust) & 30 & 3.823 & 3.823 & -- & -- & ref \\
+mean & nominal (mean, K=1) & 30 & 10.75 & 10.75 & 9.060e-11 & 1 & + \\
+mean & cvar & 10 & 3.798 & 3.798 & 6.036e-06 & 0 & - \\
+mean & worst & 10 & \textbf{3.663} & \textbf{3.663} & 6.036e-06 & 0 & - \\
+p95 & mean+std (robust) & 30 & 17.08 & 17.08 & -- & -- & ref \\
+p95 & nominal (mean, K=1) & 30 & 51.77 & 51.77 & 9.060e-11 & 1 & + \\
+p95 & cvar & 10 & 16.49 & 16.48 & 6.036e-06 & 0 & - \\
+p95 & worst & 10 & 15.42 & 15.42 & 6.036e-06 & 0 & - \\
+cvar & mean+std (robust) & 30 & 14.45 & 14.45 & -- & -- & ref \\
+cvar & nominal (mean, K=1) & 30 & 46.91 & 46.91 & 9.060e-11 & 1 & + \\
+cvar & cvar & 10 & 14.04 & 14.04 & 6.036e-06 & 0 & - \\
+cvar & worst & 10 & 13.06 & 13.06 & 6.036e-06 & 0 & - \\
+worst & mean+std (robust) & 30 & 118.4 & 118.4 & -- & -- & ref \\
+worst & nominal (mean, K=1) & 30 & 147.9 & 147.9 & 9.060e-11 & 1 & + \\
+worst & cvar & 10 & 117.3 & 117.3 & 6.036e-06 & 0 & - \\
+worst & worst & 10 & 112 & 112 & 6.036e-06 & 0 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

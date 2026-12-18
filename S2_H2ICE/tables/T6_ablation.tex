@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: ablation of the proposed optimiser (PID). 'L-SHADE+PS' is the critical control (L-SHADE with the same final pattern search).}
+\label{tab:S2_abl}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Variant & OBL/Levy/PS & Mean & Std & Best & Median & Worst & p (Holm) & A12 & +/=/- \\
+\midrule
+Proposed & +++ & 0.3964 & 7.035e-09 & 0.3964 & 0.3964 & 0.3964 & 0.0063 & 0.7467 & + \\
+Prop-noOBL & -++ & 0.3964 & 3.363e-09 & 0.3964 & 0.3964 & 0.3964 & 9.847e-04 & 0.7867 & + \\
+Prop-noLevy & +-+ & 0.3964 & 1.668e-09 & 0.3964 & 0.3964 & 0.3964 & 0.0764 & 0.6767 & = \\
+Prop-noPS & ++- & 0.3964 & 1.788e-09 & 0.3964 & 0.3964 & 0.3964 & 0.6347 & 0.5944 & = \\
+Prop-onlyOBL & +-- & 0.3964 & 7.241e-10 & 0.3964 & \textbf{0.3964} & 0.3964 & 0.7618 & 0.4767 & = \\
+Prop-onlyLevy & -+- & 0.3964 & 2.047e-09 & 0.3964 & 0.3964 & 0.3964 & 0.6347 & 0.5778 & = \\
+L-SHADE+PS & --+ & 0.3964 & 1.823e-09 & 0.3964 & 0.3964 & 0.3964 & 0.0664 & 0.6867 & = \\
+L-SHADE & --- & \textbf{0.3964} & 5.085e-10 & 0.3964 & 0.3964 & 0.3964 & -- & -- & ref \\
+\bottomrule
+\end{tabular}
+\end{table}

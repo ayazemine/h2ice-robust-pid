@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: wall-clock time per run (PID).}
+\label{tab:S2_rt_PID}
+\begin{tabular}{lrrrr}
+\toprule
+Algorithm & Mean time (s) & Std (s) & Simulations & Device \\
+\midrule
+PSO & 411 & 7.812 & 3000 & numpy \\
+DE & 409.5 & 8.521 & 3000 & numpy \\
+GWO & 409.8 & 8.926 & 3000 & numpy \\
+WOA & 408.1 & 8.202 & 3000 & numpy \\
+HHO & 952.4 & 16.5 & 3000 & numpy \\
+CMA-ES & 1505 & 20.98 & 3000 & numpy \\
+L-SHADE & 626 & 10.89 & 3000 & numpy \\
+L-SHADE+PS & 632.7 & 10.04 & 2808 & numpy \\
+Proposed & 626.8 & 14.43 & 2807 & numpy \\
+\bottomrule
+\end{tabular}
+\end{table}

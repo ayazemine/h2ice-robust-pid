@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: best training cost over 30 independent runs (PID). +/=/-: L-SHADE significantly better/equal/worse (Mann-Whitney U, Holm, $\alpha$=0.05).}
+\label{tab:S2_stats_PID}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Algorithm & Mean & Std & Best & Median & Worst & Rank & p (Holm) & A12 & +/=/- \\
+\midrule
+PSO & 0.3964 & 5.593e-09 & 0.3964 & 0.3964 & 0.3964 & 4 & 2.229e-09 & 0.9667 & + \\
+DE & 0.3964 & 1.289e-07 & 0.3964 & 0.3964 & 0.3964 & 5 & 2.416e-10 & 0.9989 & + \\
+GWO & 0.3964 & 1.339e-06 & 0.3964 & 0.3964 & 0.3964 & 7 & 2.416e-10 & 1 & + \\
+WOA & 0.3965 & 6.812e-05 & 0.3964 & 0.3964 & 0.3967 & 8 & 2.416e-10 & 1 & + \\
+HHO & 0.3975 & 0.0056 & 0.3964 & 0.3964 & 0.427 & 9 & 2.416e-10 & 1 & + \\
+CMA-ES & 0.3964 & 1.085e-06 & \textbf{0.3964} & 0.3964 & 0.3964 & 6 & 0.0017 & 0.76 & + \\
+L-SHADE & \textbf{0.3964} & \textbf{5.085e-10} & 0.3964 & \textbf{0.3964} & \textbf{0.3964} & 1 & -- & -- & ref \\
+L-SHADE+PS & 0.3964 & 1.823e-09 & 0.3964 & 0.3964 & 0.3964 & 2 & 0.0133 & 0.6867 & + \\
+Proposed & 0.3964 & 7.035e-09 & 0.3964 & 0.3964 & 0.3964 & 3 & 0.0021 & 0.7467 & + \\
+\bottomrule
+\end{tabular}
+\end{table}

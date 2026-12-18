@@ -1,0 +1,24 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: time of one batched cost evaluation per backend and batch size (robust objective, K=30 scenarios) and agreement with NumPy (float64).}
+\label{tab:S2_bench}
+\begin{tabular}{lrrrr}
+\toprule
+Device & Batch (sims) & Time (s) & ms / simulation & max rel. diff vs NumPy \\
+\midrule
+numpy & 30 & 2.3 & 76.65 & 0 \\
+torch:cpu & 30 & 10.19 & 339.5 & 4.796e-16 \\
+torch:cuda:0 & 30 & 53.32 & 1777 & 2.398e-15 \\
+numpy & 240 & 2.66 & 11.08 & 0 \\
+torch:cpu & 240 & 10.37 & 43.19 & 5.953e-15 \\
+torch:cuda:0 & 240 & 55.06 & 229.4 & 5.280e-15 \\
+numpy & 1920 & 4.561 & 2.375 & 0 \\
+torch:cpu & 1920 & 12.25 & 6.38 & 1.627e-14 \\
+torch:cuda:0 & 1920 & 54.95 & 28.62 & 1.439e-14 \\
+numpy & 1.536e+04 & 19.61 & 1.277 & 0 \\
+torch:cpu & 1.536e+04 & 30.53 & 1.988 & 3.452e-14 \\
+torch:cuda:0 & 1.536e+04 & 54.51 & 3.549 & 3.480e-14 \\
+\bottomrule
+\end{tabular}
+\end{table}

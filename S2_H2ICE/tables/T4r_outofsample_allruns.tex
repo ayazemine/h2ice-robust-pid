@@ -1,0 +1,39 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: out-of-sample mean cost of the solutions of ALL runs (100 random plants, unseen seeds); Mann-Whitney U vs L-SHADE, Holm.}
+\label{tab:S2_allruns}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Type & Algorithm & Mean & Median & Worst & p (Holm) & A12 & +/=/- \\
+\midrule
+FOPID & PSO & 11.65 & 11.66 & 11.76 & 0.2517 & 0.6622 & = \\
+FOPID & DE & 11.64 & 11.63 & 11.65 & 1 & 0.4022 & = \\
+FOPID & GWO & 11.67 & 11.67 & 11.79 & 0.3389 & 0.6489 & = \\
+FOPID & WOA & 11.94 & 11.6 & 18.79 & 1 & 0.4989 & = \\
+FOPID & HHO & 11.45 & 11.55 & 13.21 & 1 & 0.4278 & = \\
+FOPID & CMA-ES & 11.65 & 11.64 & 11.76 & 1 & 0.5789 & = \\
+FOPID & L-SHADE & 11.64 & 11.64 & 11.68 & -- & -- & ref \\
+FOPID & L-SHADE+PS & 11.64 & 11.64 & 11.67 & 1 & 0.5378 & = \\
+FOPID & Proposed & 11.64 & 11.64 & 11.67 & 1 & 0.5522 & = \\
+PID2F & PSO & 7.289 & 7.29 & 7.301 & 0.56 & 0.6267 & = \\
+PID2F & DE & 7.289 & 7.289 & 7.317 & 1 & 0.5433 & = \\
+PID2F & GWO & 7.291 & 7.284 & 7.509 & 0.1251 & 0.3178 & = \\
+PID2F & WOA & \textbf{7.072} & \textbf{7.169} & 8.121 & 0.1896 & 0.3333 & = \\
+PID2F & HHO & 7.213 & 7.278 & 8.5 & 1 & 0.4678 & = \\
+PID2F & CMA-ES & 7.287 & 7.289 & 7.298 & 1 & 0.4389 & = \\
+PID2F & L-SHADE & 7.289 & 7.289 & \textbf{7.29} & -- & -- & ref \\
+PID2F & L-SHADE+PS & 7.289 & 7.289 & 7.291 & 1 & 0.5178 & = \\
+PID2F & Proposed & 7.289 & 7.289 & 7.292 & 1 & 0.5644 & = \\
+PID & PSO & 10.12 & 10.12 & 10.12 & 1 & 0.5244 & = \\
+PID & DE & 10.12 & 10.12 & 10.13 & 1 & 0.4644 & = \\
+PID & GWO & 10.12 & 10.12 & 10.14 & 7.611e-05 & 0.8333 & + \\
+PID & WOA & 10.11 & 10.11 & 10.2 & 1 & 0.4333 & = \\
+PID & HHO & 10.11 & 10.12 & 10.81 & 1 & 0.5333 & = \\
+PID & CMA-ES & 10.12 & 10.13 & 10.13 & 0.0024 & 0.77 & + \\
+PID & L-SHADE & 10.12 & 10.12 & 10.12 & -- & -- & ref \\
+PID & L-SHADE+PS & 10.12 & 10.12 & 10.12 & 0.8719 & 0.61 & = \\
+PID & Proposed & 10.12 & 10.12 & 10.12 & 1 & 0.5156 & = \\
+\bottomrule
+\end{tabular}
+\end{table}

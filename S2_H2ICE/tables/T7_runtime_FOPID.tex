@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: wall-clock time per run (FOPID).}
+\label{tab:S2_rt_FOPID}
+\begin{tabular}{lrrrr}
+\toprule
+Algorithm & Mean time (s) & Std (s) & Simulations & Device \\
+\midrule
+PSO & 701.7 & 5.68 & 5000 & numpy \\
+DE & 700.9 & 6.695 & 5000 & numpy \\
+GWO & 701.3 & 5.942 & 5000 & numpy \\
+WOA & 699.1 & 6.126 & 5000 & numpy \\
+HHO & 1636 & 16.62 & 5000 & numpy \\
+CMA-ES & 2571 & 15.07 & 5000 & numpy \\
+L-SHADE & 743.3 & 4.489 & 5000 & numpy \\
+L-SHADE+PS & 763.4 & 29.16 & 4733 & numpy \\
+Proposed & 781 & 30.75 & 4756 & numpy \\
+\bottomrule
+\end{tabular}
+\end{table}

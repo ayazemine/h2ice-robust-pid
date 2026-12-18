@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+_quick*/
+_archive*/
+*.err.log
+S2_H2ICE/paper/submission/

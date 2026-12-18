@@ -1,0 +1,111 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: Morris elementary effects of log10 J over all 9 uncertain parameters (12 trajectories, 6 levels, unit-hypercube step 0.6); 9 plant-infeasible points excluded. mu* = mean |EE| (overall importance), sigma = std EE (non-linearity / interactions).}
+\label{tab:S2_morris}
+\begin{tabular}{lrrrrr}
+\toprule
+Controller & Parameter & n EE & mu & mu* & sigma \\
+\midrule
+ZN & J & 11 & 0.0849 & 0.1081 & 0.109 \\
+ZN & c\_m & 10 & -0.275 & 0.275 & 0.2219 \\
+ZN & c\_d & 11 & 0.2558 & 0.2558 & 0.3553 \\
+ZN & lam\_off & 12 & -0.8397 & 0.8692 & 0.9762 \\
+ZN & f0 & 10 & 0.9164 & 0.9164 & 1.197 \\
+ZN & f1 & 12 & 0.0714 & 0.0967 & 0.2329 \\
+ZN & k\_e & 11 & -1.709 & 1.722 & 1.659 \\
+ZN & tau\_a & 11 & 0.0761 & 0.0782 & 0.0654 \\
+ZN & a\_th & 10 & 0.032 & 0.0919 & 0.1452 \\
+TL & J & 11 & 0.0868 & 0.0901 & 0.173 \\
+TL & c\_m & 10 & 0.0089 & 0.0174 & 0.0182 \\
+TL & c\_d & 11 & 0.0129 & 0.0194 & 0.0376 \\
+TL & lam\_off & 12 & -0.206 & 0.326 & 0.4623 \\
+TL & f0 & 10 & 0.3302 & 0.3302 & 0.4647 \\
+TL & f1 & 12 & 0.061 & 0.061 & 0.0268 \\
+TL & k\_e & 11 & -1.006 & 1.006 & 1.01 \\
+TL & tau\_a & 11 & 0.004 & 0.0073 & 0.0095 \\
+TL & a\_th & 10 & -0.0882 & 0.0882 & 0.0232 \\
+MIGO (Ms<=1.4) & J & 11 & 0.166 & 0.166 & 0.1506 \\
+MIGO (Ms<=1.4) & c\_m & 10 & -0.2267 & 0.2267 & 0.0869 \\
+MIGO (Ms<=1.4) & c\_d & 11 & 0.0475 & 0.0475 & 0.0252 \\
+MIGO (Ms<=1.4) & lam\_off & 12 & -0.6572 & 0.7265 & 0.9651 \\
+MIGO (Ms<=1.4) & f0 & 10 & 0.5692 & 0.5692 & 1.058 \\
+MIGO (Ms<=1.4) & f1 & 12 & 0.0068 & 0.0206 & 0.0254 \\
+MIGO (Ms<=1.4) & k\_e & 11 & -1.531 & 1.531 & 1.429 \\
+MIGO (Ms<=1.4) & tau\_a & 11 & 0.0281 & 0.0328 & 0.0205 \\
+MIGO (Ms<=1.4) & a\_th & 10 & -0.0385 & 0.0404 & 0.0239 \\
+L-SHADE+PS-PID & J & 11 & -0.0101 & 0.1375 & 0.1809 \\
+L-SHADE+PS-PID & c\_m & 10 & -0.3912 & 0.3912 & 0.3497 \\
+L-SHADE+PS-PID & c\_d & 11 & 0.5639 & 0.5639 & 0.8743 \\
+L-SHADE+PS-PID & lam\_off & 12 & -1.014 & 1.014 & 0.9918 \\
+L-SHADE+PS-PID & f0 & 10 & 1.155 & 1.155 & 1.284 \\
+L-SHADE+PS-PID & f1 & 12 & 0.1705 & 0.2273 & 0.4543 \\
+L-SHADE+PS-PID & k\_e & 11 & -1.521 & 1.622 & 1.59 \\
+L-SHADE+PS-PID & tau\_a & 11 & 0.1116 & 0.1131 & 0.0732 \\
+L-SHADE+PS-PID & a\_th & 10 & 0.0528 & 0.0812 & 0.132 \\
+L-SHADE-PID & J & 11 & -0.0101 & 0.1375 & 0.1809 \\
+L-SHADE-PID & c\_m & 10 & -0.3912 & 0.3912 & 0.3497 \\
+L-SHADE-PID & c\_d & 11 & 0.5639 & 0.5639 & 0.8743 \\
+L-SHADE-PID & lam\_off & 12 & -1.014 & 1.014 & 0.9918 \\
+L-SHADE-PID & f0 & 10 & 1.155 & 1.155 & 1.284 \\
+L-SHADE-PID & f1 & 12 & 0.1705 & 0.2273 & 0.4543 \\
+L-SHADE-PID & k\_e & 11 & -1.521 & 1.622 & 1.59 \\
+L-SHADE-PID & tau\_a & 11 & 0.1116 & 0.1131 & 0.0732 \\
+L-SHADE-PID & a\_th & 10 & 0.0528 & 0.0812 & 0.132 \\
+L-SHADE-PID2F & J & 11 & -0.0173 & 0.1299 & 0.169 \\
+L-SHADE-PID2F & c\_m & 10 & -0.4266 & 0.4266 & 0.6011 \\
+L-SHADE-PID2F & c\_d & 11 & 0.5925 & 0.5925 & 0.8708 \\
+L-SHADE-PID2F & lam\_off & 12 & -1.091 & 1.091 & 1.063 \\
+L-SHADE-PID2F & f0 & 10 & 0.7987 & 0.7987 & 1.195 \\
+L-SHADE-PID2F & f1 & 12 & 0.0272 & 0.0704 & 0.1305 \\
+L-SHADE-PID2F & k\_e & 11 & -1.532 & 1.629 & 1.618 \\
+L-SHADE-PID2F & tau\_a & 11 & 0.1026 & 0.1042 & 0.0687 \\
+L-SHADE-PID2F & a\_th & 10 & 0.0364 & 0.0707 & 0.1482 \\
+L-SHADE-FOPID & J & 11 & 0.0665 & 0.2938 & 0.523 \\
+L-SHADE-FOPID & c\_m & 10 & -0.3829 & 0.3829 & 0.4242 \\
+L-SHADE-FOPID & c\_d & 11 & 0.3245 & 0.3245 & 0.4089 \\
+L-SHADE-FOPID & lam\_off & 12 & -0.6335 & 0.6349 & 0.6889 \\
+L-SHADE-FOPID & f0 & 10 & 1.233 & 1.233 & 1.188 \\
+L-SHADE-FOPID & f1 & 12 & 0.284 & 0.3223 & 0.5555 \\
+L-SHADE-FOPID & k\_e & 11 & -1.638 & 1.711 & 1.639 \\
+L-SHADE-FOPID & tau\_a & 11 & 0.1028 & 0.1035 & 0.0913 \\
+L-SHADE-FOPID & a\_th & 10 & 0.0194 & 0.0418 & 0.0543 \\
+L-SHADE-PID-R & J & 11 & 0.1941 & 0.1941 & 0.3039 \\
+L-SHADE-PID-R & c\_m & 10 & 0.0078 & 0.0118 & 0.0122 \\
+L-SHADE-PID-R & c\_d & 11 & -8.714e-04 & 0.0048 & 0.007 \\
+L-SHADE-PID-R & lam\_off & 12 & -0.1656 & 0.3471 & 0.6476 \\
+L-SHADE-PID-R & f0 & 10 & 0.09 & 0.0929 & 0.0502 \\
+L-SHADE-PID-R & f1 & 12 & 0.0376 & 0.0456 & 0.0332 \\
+L-SHADE-PID-R & k\_e & 11 & -0.6718 & 0.6718 & 0.9284 \\
+L-SHADE-PID-R & tau\_a & 11 & 4.815e-04 & 0.005 & 0.0068 \\
+L-SHADE-PID-R & a\_th & 10 & -0.046 & 0.0591 & 0.0431 \\
+L-SHADE-FOPID-R & J & 11 & -0.1578 & 0.3596 & 0.8015 \\
+L-SHADE-FOPID-R & c\_m & 10 & 0.3603 & 0.3611 & 0.8187 \\
+L-SHADE-FOPID-R & c\_d & 11 & 0.4032 & 0.4032 & 0.7365 \\
+L-SHADE-FOPID-R & lam\_off & 12 & -0.7857 & 0.8292 & 1.033 \\
+L-SHADE-FOPID-R & f0 & 10 & -0.0364 & 0.1201 & 0.25 \\
+L-SHADE-FOPID-R & f1 & 12 & 0.0221 & 0.0296 & 0.0418 \\
+L-SHADE-FOPID-R & k\_e & 11 & -0.3949 & 0.8789 & 1.424 \\
+L-SHADE-FOPID-R & tau\_a & 11 & 0.088 & 0.0898 & 0.185 \\
+L-SHADE-FOPID-R & a\_th & 10 & 0.2801 & 0.319 & 0.6416 \\
+L-SHADE-PID+FF & J & 11 & 0.0547 & 0.2363 & 0.4087 \\
+L-SHADE-PID+FF & c\_m & 10 & -0.3604 & 0.3604 & 0.2419 \\
+L-SHADE-PID+FF & c\_d & 11 & 0.5857 & 0.5857 & 0.9048 \\
+L-SHADE-PID+FF & lam\_off & 12 & -0.9506 & 0.9506 & 1.002 \\
+L-SHADE-PID+FF & f0 & 10 & 1.079 & 1.079 & 1.078 \\
+L-SHADE-PID+FF & f1 & 12 & 0.3078 & 0.3796 & 0.6736 \\
+L-SHADE-PID+FF & k\_e & 11 & -1.545 & 1.658 & 1.505 \\
+L-SHADE-PID+FF & tau\_a & 11 & 0.1225 & 0.1236 & 0.092 \\
+L-SHADE-PID+FF & a\_th & 10 & 0.0436 & 0.0535 & 0.0795 \\
+LQI (full state) & J & 11 & -0.4455 & 0.5486 & 1.078 \\
+LQI (full state) & c\_m & 10 & -0.6209 & 0.6963 & 0.7982 \\
+LQI (full state) & c\_d & 11 & 0.4395 & 0.4395 & 0.6465 \\
+LQI (full state) & lam\_off & 12 & -1.2 & 1.202 & 1.223 \\
+LQI (full state) & f0 & 10 & 0.6247 & 0.626 & 0.9965 \\
+LQI (full state) & f1 & 12 & 0.0425 & 0.113 & 0.2485 \\
+LQI (full state) & k\_e & 11 & -1.06 & 1.377 & 1.596 \\
+LQI (full state) & tau\_a & 11 & 0.2106 & 0.2106 & 0.4569 \\
+LQI (full state) & a\_th & 10 & -0.004 & 0.041 & 0.0665 \\
+\bottomrule
+\end{tabular}
+\end{table}

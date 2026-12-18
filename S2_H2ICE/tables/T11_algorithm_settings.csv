@@ -1,0 +1,11 @@
+Algorithm,Settings
+PSO,"constriction w=0.7298, c1=c2=1.49618, |v|<=0.2(ub-lb)"
+DE,"DE/rand/1/bin, F=0.5, CR=0.9"
+GWO,"a: 2->0 linearly in FEs, elitist leaders"
+WOA,"a: 2->0 linearly, b=1, p_spiral=0.5"
+HHO,"E0~U(-1,1), Levy beta=1.5, greedy rapid dives"
+CMA-ES,"lambda=max(8,4+3ln d), sigma0=0.3 (normalised), restart on stagnation"
+L-SHADE,"N_init=18d, H=6, p=0.11, |A|=2.6N, LPSR to 4"
+Proposed,"L-SHADE + chaotic OBL init + Levy re-seeding (stag=8 gen, 20%) + batch pattern search (last 10% FEs)"
+L-SHADE+PS,L-SHADE + the same batch pattern search (last 10% FEs); control for the PS component
+Protocol,"30 runs, FE budget 1000*d, pop 30, robust K=32, MC N=1000, MO runs 30"

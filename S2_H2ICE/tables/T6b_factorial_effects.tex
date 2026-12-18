@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: 2$^3$ factorial analysis of the three components (PID). Effect = mean log10 cost at '+' minus at '-' of the contrast; negative = lowers the cost; percentile bootstrap 95\% CI.}
+\label{tab:S2_fact}
+\begin{tabular}{lrrrr}
+\toprule
+Term & Effect on log10 cost & 95\% CI low & 95\% CI high & Significant \\
+\midrule
+OBL & 9.394e-11 & -6.551e-10 & 9.376e-10 & no \\
+Levy & 1.115e-09 & 3.173e-10 & 2.001e-09 & yes \\
+PS & 1.656e-09 & 9.098e-10 & 2.534e-09 & yes \\
+OBL x Levy & 1.234e-10 & -6.360e-10 & 1.011e-09 & no \\
+OBL x PS & -1.430e-11 & -7.434e-10 & 8.580e-10 & no \\
+Levy x PS & 6.547e-10 & -1.257e-10 & 1.499e-09 & no \\
+OBL x Levy x PS & 7.098e-11 & -7.011e-10 & 9.480e-10 & no \\
+\bottomrule
+\end{tabular}
+\end{table}

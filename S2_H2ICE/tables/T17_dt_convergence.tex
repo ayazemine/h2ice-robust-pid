@@ -1,0 +1,32 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: integration-step convergence (plant RK4 step dt=0.002 s refined; controller rate and disturbance realisation unchanged).}
+\label{tab:S2_dt}
+\begin{tabular}{lrrrrr}
+\toprule
+Scenario & Controller & J (dt) & J (dt/2) & J (dt/4) & rel. err. dt vs finest \\
+\midrule
+train & ZN & 0.424 & 0.4234 & 0.4232 & 0.0019 \\
+train & TL & 1.1 & 1.1 & 1.1 & 9.903e-05 \\
+train & MIGO (Ms<=1.4) & 0.7434 & 0.7428 & 0.7425 & 0.0012 \\
+train & L-SHADE+PS-PID & 0.3964 & 0.3958 & 0.3953 & 0.0028 \\
+train & L-SHADE-PID & 0.3964 & 0.3958 & 0.3953 & 0.0028 \\
+train & L-SHADE-PID2F & 0.3789 & 0.3782 & 0.3778 & 0.0029 \\
+train & L-SHADE-FOPID & 0.3702 & 0.3698 & 0.3693 & 0.0026 \\
+train & L-SHADE-PID-R & 1.045 & 1.045 & 1.045 & 1.642e-04 \\
+train & L-SHADE-FOPID-R & 0.9458 & 0.945 & 0.9446 & 0.0013 \\
+train & L-SHADE-PID+FF & 0.4558 & 0.4548 & 0.4542 & 0.0037 \\
+test & ZN & 0.2667 & 0.2658 & 0.2655 & 0.0047 \\
+test & TL & 0.8766 & 0.8763 & 0.8763 & 3.712e-04 \\
+test & MIGO (Ms<=1.4) & 0.4115 & 0.4105 & 0.4102 & 0.003 \\
+test & L-SHADE+PS-PID & 0.3084 & 0.3058 & 0.305 & 0.0113 \\
+test & L-SHADE-PID & 0.3084 & 0.3058 & 0.305 & 0.0113 \\
+test & L-SHADE-PID2F & 0.2956 & 0.2939 & 0.2934 & 0.0077 \\
+test & L-SHADE-FOPID & 0.3088 & 0.3075 & 0.3069 & 0.0062 \\
+test & L-SHADE-PID-R & 0.7261 & 0.7258 & 0.7256 & 7.020e-04 \\
+test & L-SHADE-FOPID-R & 0.5018 & 0.5013 & 0.5012 & 0.0012 \\
+test & L-SHADE-PID+FF & 0.3474 & 0.345 & 0.3436 & 0.0111 \\
+\bottomrule
+\end{tabular}
+\end{table}

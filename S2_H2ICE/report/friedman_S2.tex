@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: Friedman ranks over 90 blocks (controller type x run). Runs are independent samples of each stochastic algorithm, not paired problem instances, so the block count is a liberal N; the Kruskal-Wallis omnibus per controller type and the pairwise Mann-Whitney tests of T1 are the primary evidence. Post-hoc vs L-SHADE: Demsar z-test, Holm.}
+\label{tab:friedman_S2}
+\begin{tabular}{lrr}
+\toprule
+Algorithm & Mean rank & p vs ref (Holm) \\
+\midrule
+L-SHADE & 2.822 & -- \\
+L-SHADE+PS & 3.056 & 0.5676 \\
+Proposed & 3.489 & 0.2173 \\
+DE & 3.556 & 0.2173 \\
+PSO & 4.022 & 0.0132 \\
+CMA-ES & 4.178 & 0.0045 \\
+GWO & 7.044 & 0 \\
+HHO & 8.067 & 0 \\
+WOA & 8.767 & 0 \\
+Friedman chi2=507.570 (tie-corrected), p=0.00e+00; Iman-Davenport F=212.653, p=0.00e+00; Nemenyi CD=1.266 (N=90, k=9) & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

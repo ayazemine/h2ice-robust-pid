@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: best training cost over 30 independent runs (PID2F). +/=/-: L-SHADE significantly better/equal/worse (Mann-Whitney U, Holm, $\alpha$=0.05).}
+\label{tab:S2_stats_PID2F}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Algorithm & Mean & Std & Best & Median & Worst & Rank & p (Holm) & A12 & +/=/- \\
+\midrule
+PSO & 0.3789 & 2.253e-07 & 0.3789 & 0.3789 & 0.3789 & 4 & 0.6847 & 0.5911 & = \\
+DE & 0.3789 & 1.967e-05 & 0.3789 & 0.3789 & 0.379 & 6 & 0.0751 & 0.6833 & = \\
+GWO & 0.379 & 5.875e-04 & 0.3789 & 0.3789 & 0.3821 & 7 & 2.416e-10 & 1 & + \\
+WOA & 0.4441 & 0.0624 & 0.3793 & 0.4164 & 0.5701 & 9 & 2.416e-10 & 1 & + \\
+HHO & 0.4014 & 0.0402 & 0.3789 & 0.38 & 0.5256 & 8 & 2.416e-10 & 1 & + \\
+CMA-ES & 0.3789 & 2.643e-06 & \textbf{0.3789} & \textbf{0.3789} & 0.3789 & 5 & 1 & 0.4722 & = \\
+L-SHADE & \textbf{0.3789} & \textbf{3.293e-08} & 0.3789 & 0.3789 & \textbf{0.3789} & 1 & -- & -- & ref \\
+L-SHADE+PS & 0.3789 & 4.826e-08 & 0.3789 & 0.3789 & 0.3789 & 2 & 1 & 0.5367 & = \\
+Proposed & 0.3789 & 5.398e-08 & 0.3789 & 0.3789 & 0.3789 & 3 & 0.2222 & 0.6444 & = \\
+\bottomrule
+\end{tabular}
+\end{table}

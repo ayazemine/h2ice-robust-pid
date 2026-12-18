@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: best training cost over 30 independent runs (FOPID). +/=/-: L-SHADE significantly better/equal/worse (Mann-Whitney U, Holm, $\alpha$=0.05).}
+\label{tab:S2_stats_FOPID}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Algorithm & Mean & Std & Best & Median & Worst & Rank & p (Holm) & A12 & +/=/- \\
+\midrule
+PSO & 0.3702 & 7.783e-06 & 0.3702 & 0.3702 & 0.3703 & 6 & 0.0015 & 0.7678 & + \\
+DE & \textbf{0.3702} & \textbf{8.593e-07} & 0.3702 & \textbf{0.3702} & \textbf{0.3702} & 1 & 4.757e-05 & 0.1667 & - \\
+GWO & 0.3703 & 1.700e-05 & 0.3702 & 0.3703 & 0.3703 & 7 & 2.416e-10 & 1 & + \\
+WOA & 0.3998 & 0.0251 & 0.3711 & 0.3963 & 0.4604 & 9 & 2.416e-10 & 1 & + \\
+HHO & 0.3868 & 0.0217 & 0.3703 & 0.3741 & 0.4402 & 8 & 2.416e-10 & 1 & + \\
+CMA-ES & 0.3702 & 7.714e-06 & \textbf{0.3702} & 0.3702 & 0.3703 & 5 & 0.1452 & 0.6489 & = \\
+L-SHADE & 0.3702 & 2.223e-06 & 0.3702 & 0.3702 & 0.3702 & 3 & -- & -- & ref \\
+L-SHADE+PS & 0.3702 & 1.819e-06 & 0.3702 & 0.3702 & 0.3702 & 2 & 0.7422 & 0.4478 & = \\
+Proposed & 0.3702 & 1.689e-06 & 0.3702 & 0.3702 & 0.3702 & 4 & 0.7422 & 0.5678 & = \\
+\bottomrule
+\end{tabular}
+\end{table}

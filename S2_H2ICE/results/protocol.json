@@ -1,0 +1,39 @@
+{
+  "fes_per_dim": 1000,
+  "pop": 30,
+  "n_train_scen": 32,
+  "train_seed": 20260101,
+  "mc_seed": 777,
+  "mo_pop": 60,
+  "mo_fes": 6000,
+  "n_runs": 30,
+  "algorithms": [
+    "PSO",
+    "DE",
+    "GWO",
+    "WOA",
+    "HHO",
+    "CMA-ES",
+    "L-SHADE",
+    "L-SHADE+PS",
+    "Proposed"
+  ],
+  "robust_algorithms": [
+    "Proposed",
+    "L-SHADE",
+    "CMA-ES"
+  ],
+  "kinds": [
+    "PID",
+    "FOPID",
+    "PID2F"
+  ],
+  "n_mc": 1000,
+  "n_mc_allruns": 100,
+  "mo_runs": 30,
+  "mo_algorithms": [
+    "NSGA-II",
+    "MOEAD"
+  ],
+  "mc_spread_ext": 1.3
+}

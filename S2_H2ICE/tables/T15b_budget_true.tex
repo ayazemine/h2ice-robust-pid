@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: TRUE FE-budget sensitivity - separate optimisation runs with 25%/50% of the budget (the population-size schedule and the final pattern search scale with the budget, so truncated curves in T15 are not equivalent); 100% = the nominal runs. Mann-Whitney U vs L-SHADE within each budget, Holm.}
+\label{tab:S2_budget_true}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Type & Budget & Algorithm & Runs & Median & Mean & Std & p (Holm) & A12 & +/=/- \\
+\midrule
+PID & 25\% & L-SHADE+PS & 10 & 0.3964 & 0.3964 & 3.840e-06 & 0.028 & 0.2 & - \\
+PID & 25\% & L-SHADE & 10 & 0.3964 & 0.3964 & 3.942e-06 & -- & -- & ref \\
+PID & 25\% & Proposed & 10 & 0.3964 & 0.3964 & 1.934e-06 & 0.028 & 0.17 & - \\
+PID & 50\% & L-SHADE+PS & 10 & 0.3964 & 0.3964 & 2.485e-07 & 0.0034 & 0.08 & - \\
+PID & 50\% & L-SHADE & 10 & 0.3964 & 0.3964 & 9.761e-07 & -- & -- & ref \\
+PID & 50\% & Proposed & 10 & 0.3964 & 0.3964 & 3.925e-07 & 0.064 & 0.25 & = \\
+PID & 100\% & L-SHADE+PS & 30 & 0.3964 & 0.3964 & 1.823e-09 & 0.0133 & 0.6867 & + \\
+PID & 100\% & L-SHADE & 30 & \textbf{0.3964} & \textbf{0.3964} & 5.085e-10 & -- & -- & ref \\
+PID & 100\% & Proposed & 30 & 0.3964 & 0.3964 & 7.035e-09 & 0.0021 & 0.7467 & + \\
+\bottomrule
+\end{tabular}
+\end{table}

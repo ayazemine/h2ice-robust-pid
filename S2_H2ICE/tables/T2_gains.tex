@@ -1,0 +1,55 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: controller parameters (MEDIAN run of each method by training cost).}
+\label{tab:S2_gains}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Controller & Type & Kp & Ki & Kd & lambda & mu & Tf & b & Other \\
+\midrule
+ZN & PID & 2.315 & 4.469 & 0.2998 &  &  &  &  &  \\
+TL & PID & 1.754 & 0.7694 & 0.2884 &  &  &  &  &  \\
+CMA-ES-FOPID & FOPID & 4.053 & 6.312 & 0.2243 & 1.021 & 1.317 &  &  &  \\
+DE-FOPID & FOPID & 4.056 & 6.257 & 0.2213 & 1.022 & 1.321 &  &  &  \\
+GWO-FOPID & FOPID & 4.099 & 6.398 & 0.2271 & 1.022 & 1.318 &  &  &  \\
+HHO-FOPID & FOPID & 3.448 & 6.313 & 0.2487 & 0.9961 & 1.214 &  &  &  \\
+L-SHADE+PS-FOPID & FOPID & 4.058 & 6.26 & 0.221 & 1.023 & 1.322 &  &  &  \\
+L-SHADE-FOPID & FOPID & 4.042 & 6.274 & 0.2235 & 1.021 & 1.317 &  &  &  \\
+PSO-FOPID & FOPID & 4.023 & 6.231 & 0.2204 & 1.021 & 1.318 &  &  &  \\
+Proposed-FOPID & FOPID & 4.064 & 6.271 & 0.2202 & 1.024 & 1.323 &  &  &  \\
+WOA-FOPID & FOPID & 3.12 & 4.834 & 0.1838 & 1.095 & 1.094 &  &  &  \\
+CMA-ES-PID2F & PID2F & 2.851 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7793 &  \\
+DE-PID2F & PID2F & 2.851 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7793 &  \\
+GWO-PID2F & PID2F & 2.858 & 4.616 & 0.268 &  &  & 0.0171 & 0.7802 &  \\
+HHO-PID2F & PID2F & 2.834 & 4.369 & 0.2547 &  &  & 0.0183 & 0.8213 &  \\
+L-SHADE+PS-PID2F & PID2F & 2.85 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7791 &  \\
+L-SHADE-PID2F & PID2F & 2.851 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7792 &  \\
+PSO-PID2F & PID2F & 2.851 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7792 &  \\
+Proposed-PID2F & PID2F & 2.851 & 4.616 & 0.2674 &  &  & 0.0173 & 0.7793 &  \\
+WOA-PID2F & PID2F & 2.258 & 3.575 & 0.2171 &  &  & 0.1106 & 0.7947 &  \\
+CMA-ES-PID & PID & 2.766 & 4.616 & 0.239 &  &  &  &  &  \\
+DE-PID & PID & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+GWO-PID & PID & 2.767 & 4.616 & 0.2391 &  &  &  &  &  \\
+HHO-PID & PID & 2.766 & 4.616 & 0.2403 &  &  &  &  &  \\
+L-SHADE+PS-PID & PID & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+L-SHADE-PID & PID & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+PSO-PID & PID & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+Proposed-PID & PID & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+WOA-PID & PID & 2.755 & 4.616 & 0.2419 &  &  &  &  &  \\
+CMA-ES-FOPID-R & FOPID & 0.9392 & 1.958 & 1.316 & 1.188 & 0.5105 &  &  &  \\
+L-SHADE-FOPID-R & FOPID & 0.9486 & 1.959 & 1.316 & 1.195 & 0.5104 &  &  &  \\
+Proposed-FOPID-R & FOPID & 0.9379 & 1.961 & 1.317 & 1.188 & 0.5104 &  &  &  \\
+CMA-ES-PID2F-R & PID2F & 2.852 & 2.967 & 0.2705 &  &  & 0.0096 & 0.113 &  \\
+L-SHADE-PID2F-R & PID2F & 2.852 & 2.967 & 0.2704 &  &  & 0.0095 & 0.1129 &  \\
+Proposed-PID2F-R & PID2F & 2.853 & 2.968 & 0.2704 &  &  & 0.0096 & 0.1128 &  \\
+CMA-ES-PID-R & PID & 0.6641 & 1.287 & 0.4035 &  &  &  &  &  \\
+L-SHADE-PID-R & PID & 0.6641 & 1.287 & 0.4035 &  &  &  &  &  \\
+Proposed-PID-R & PID & 0.6642 & 1.287 & 0.4038 &  &  &  &  &  \\
+LQI (full state) & LQI & tau\_i=0.45 s &  &  &  &  &  &  &  \\
+MIGO (Ms<=1.4) & PID & 1.129 & 3.9 & 0.3135 &  &  &  &  &  \\
+TL+FF & PID+FF & 1.754 & 0.7694 & 0.2884 &  &  &  &  &  \\
+L-SHADE-PID+FF & PID+FF & 2.766 & 4.616 & 0.2397 &  &  &  &  &  \\
+L-SHADE-PID-R+FF & PID+FF & 0.6641 & 1.287 & 0.4035 &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

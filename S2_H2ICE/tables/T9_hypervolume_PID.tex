@@ -1,0 +1,14 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: hypervolume with the FIXED reference point (2.0, 2.0) (objectives normalised by the Tyreus-Luyben loop) and IGD+ w.r.t. the pooled non-dominated front (PID); BOTH algorithms return an external non-dominated archive of all evaluated points (same size cap). Mann-Whitney U, Holm over the two metrics; A12 HV = P(HV_a > HV_NSGA-II), A12 IGD+ = P(IGD+_a < IGD+_NSGA-II). Spearman correlation of the two objectives (degeneracy check).}
+\label{tab:S2_hv_PID}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Algorithm & Runs & HV mean & HV std & IGD+ mean & IGD+ std & p HV vs NSGA-II (Holm) & p IGD+ vs NSGA-II (Holm) & A12 HV & A12 IGD+ & Spearman(f1,f2) \\
+\midrule
+MOEAD & 30 & 1.777 & 3.126e-04 & 0.0023 & 9.515e-05 & 6.040e-11 & 1.174e-09 & 1 & 0.9578 & -0.9999 \\
+NSGA-II & 30 & 1.775 & 4.513e-04 & 0.0026 & 1.280e-04 &  &  &  &  & -0.9999 \\
+\bottomrule
+\end{tabular}
+\end{table}

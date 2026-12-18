@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Hydrogen ICE idle-speed control: controller-structure variants (L-SHADE-PID re-tuned from scratch with the variant setting: {'no_schedule': {'sched': 0.0}}); out-of-sample mean cost of every run on unseen plants of each Monte Carlo scenario, Mann-Whitney U vs the standard structure, Holm (+ = standard better).}
+\label{tab:S2_variants}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Scenario & Variant & Runs & Plants & Mean J & Median J & Worst J & p vs standard (Holm) & A12 & +/=/- \\
+\midrule
+train & standard & 30 & 200 & 10.75 & 10.75 & 10.75 & -- & -- & ref \\
+train & no\_schedule & 10 & 200 & 10.75 & 10.75 & 10.75 & 0.6731 & 0.5467 & = \\
+test & standard & 30 & 200 & 0.4531 & 0.4531 & 0.4531 & -- & -- & ref \\
+test & no\_schedule & 10 & 200 & \textbf{0.4496} & \textbf{0.4496} & \textbf{0.4496} & 3.018e-06 & 0 & - \\
+test\_lowidle & standard & 30 & 200 & 8.089 & 8.089 & 8.089 & -- & -- & ref \\
+test\_lowidle & no\_schedule & 10 & 200 & 6.554 & 6.554 & 6.554 & 3.018e-06 & 0 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

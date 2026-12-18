@@ -1,0 +1,14 @@
+Parameter,Nominal,Range,Description
+c_m,5.0,"[3, 8]","manifold filling rate constant (1/s), tau_m = 1/c_m at N=1"
+a_th,2.0,"[1.8, 2.2]",throttle flow capacity (p.u.)
+J,0.5,"[0.4, 0.65]","rotational inertia (p.u. torque s / p.u. speed); base 800 rpm, 100 N m"
+k_e,1.0,"[0.85, 1.1]",indicated-torque gain (p.u.)
+f0,0.1,"[0.1, 0.2]",friction / accessory torque (cold-idle range)
+f1,0.1,"[0.08, 0.13]",viscous friction
+f2,0.05,fixed,pumping / windage loss
+tau_a,0.02,"[0.015, 0.04]",throttle servo time constant (s)
+c_d,1.0,"[0.8, 1.3]",delay in crank revolutions
+lam_off,0.0,"[-0.2, 0.2]",deviation of actual lambda from ECU target (mixture uncertainty)
+phiP_max,0.4,fixed,"abnormal-combustion limit on equivalence ratio x manifold pressure (0.40: outside the steady-state envelope of the uncertainty box - nominal 0.30 at the 0.35 p.u. load peak, 98 % of random plants feasible - so it binds only in transients; 0.33 was violated at steady state by 56 % of random plants and dominated the cost)"
+N_min,0.75,fixed,stall-risk speed (p.u.)
+sched,1.0,fixed,"ECU gain schedule with 1/g(lambda_cmd) on (1) / off (0, fixed-gain variant)"
